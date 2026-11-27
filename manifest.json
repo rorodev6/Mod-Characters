@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "packs.rpf",
+      "size": 4798213264,
+      "sha256": "ed6c55c60112704f7e551cfbb2446f7f069bfd7caa1c257bc427595cf7434651",
+      "variants": {
+        "normal": {
+          "size": 4798213264,
+          "sha256": "ec3c44bb9705d52d1bb546ab688d3b314a27adeeeae79fb8d16c6730d18c3764",
+          "payload": "payload/normal-packs.bin",
+          "payloadSha256": "061b17a31a30482c5a5d0e46237438096108c7cef97ecdd64288279c8482b8a2",
+          "hunks": [
+            {
+              "offset": 104529920,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 0
+            },
+            {
+              "offset": 104595456,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 65536
+            },
+            {
+              "offset": 104660992,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 131072
+            },
+            {
+              "offset": 104726528,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 196608
+            },
+            {
+              "offset": 104792064,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 262144
+            },
+            {
+              "offset": 3368681472,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 327680
+            },
+            {
+              "offset": 3368747008,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 393216
+            },
+            {
+              "offset": 4778033152,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 458752
+            },
+            {
+              "offset": 4778098688,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 524288
+            },
+            {
+              "offset": 4778164224,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 589824
+            },
+            {
+              "offset": 4778229760,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 655360
+            },
+            {
+              "offset": 4778295296,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 720896
+            },
+            {
+              "offset": 4778360832,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 786432
+            },
+            {
+              "offset": 4778426368,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 851968
+            },
+            {
+              "offset": 4778491904,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 917504
+            },
+            {
+              "offset": 4778557440,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 983040
+            },
+            {
+              "offset": 4778622976,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 1048576
+            },
+            {
+              "offset": 4779016192,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 1114112
+            }
+          ]
+        },
+        "bikini": {
+          "size": 4798213264,
+          "sha256": "0e4efbd844fd6dcdb49282ea8521b910ff1ad8e9445137e4088b40c102039d08",
+          "payload": "payload/bikini-packs.bin",
+          "payloadSha256": "0656601b880e76f98555572e3f410661faa9820608649dec4dbd985d2cde3209",
+          "hunks": [
+            {
+              "offset": 104529920,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 0
+            },
+            {
+              "offset": 104595456,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 65536
+            },
+            {
+              "offset": 104660992,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 131072
+            },
+            {
+              "offset": 104726528,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 196608
+            },
+            {
+              "offset": 104792064,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 262144
+            },
+            {
+              "offset": 3368681472,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 327680
+            },
+            {
+              "offset": 3368747008,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 393216
+            },
+            {
+              "offset": 4778033152,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 458752
+            },
+            {
+              "offset": 4778098688,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 524288
+            },
+            {
+              "offset": 4778164224,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 589824
+            },
+            {
+              "offset": 4778229760,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 655360
+            },
+            {
+              "offset": 4778295296,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 720896
+            },
+            {
+              "offset": 4778360832,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 786432
+            },
+            {
+              "offset": 4778426368,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 851968
+            },
+            {
+              "offset": 4778491904,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 917504
+            },
+            {
+              "offset": 4778557440,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 983040
+            },
+            {
+              "offset": 4778622976,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 1048576
+            },
+            {
+              "offset": 4779016192,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 1114112
+            }
+          ]
+        }
+      }
+    },
+    {
+      "path": "data/ttdb/peds/ttdb_peds_2_3.ttpf",
+      "size": 937699072,
+      "sha256": "8ebca98d174266f5cf18cb50cc3c5ca5e7ecdbc84604f352bb6ff4fb05f9c2ef",
+      "variants": {
+        "normal": {
+          "size": 937748736,
+          "sha256": "5387707656a9023e9da3e27c398ef1eb9407a14e640c5ca28ea1737dedadcedb",
+          "payload": "payload/normal-skin.bin",
+          "payloadSha256": "d6052039375b3bc0381c5838955005c6059e08cc3e4573f50e821cf29d464b05",
+          "hunks": [
+            {
+              "offset": 65536,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 0
+            },
+            {
+              "offset": 131072,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 65536
+            },
+            {
+              "offset": 534032896,
+              "remove": 145408,
+              "length": 195072,
+              "dataOffset": 131072
+            }
+          ]
+        },
+        "bikini": {
+          "size": 937748736,
+          "sha256": "5387707656a9023e9da3e27c398ef1eb9407a14e640c5ca28ea1737dedadcedb",
+          "payload": "payload/bikini-skin.bin",
+          "payloadSha256": "d6052039375b3bc0381c5838955005c6059e08cc3e4573f50e821cf29d464b05",
+          "hunks": [
+            {
+              "offset": 65536,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 0
+            },
+            {
+              "offset": 131072,
+              "remove": 65536,
+              "length": 65536,
+              "dataOffset": 65536
+            },
+            {
+              "offset": 534032896,
+              "remove": 145408,
+              "length": 195072,
+              "dataOffset": 131072
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

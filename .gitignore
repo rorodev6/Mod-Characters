@@ -1,0 +1,10 @@
+build/
+*.rpf
+*.ttpf
+*.blend
+*.exe
+*.log
+*.tsv
+*.zip
+.MandyBackup/
+.MandyStage-*/
